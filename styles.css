@@ -125,6 +125,8 @@ p { margin: 0 0 1rem; }
 .plenary-questions article span { color: var(--teal-light); font-size: 24px; font-weight: 800; }
 .plenary-questions article p { margin: 1rem 0 0; font-size: 24px; line-height: 1.42; }
 .exit-ticket { margin: 1.4rem 0 0; padding: 1rem 1.2rem; border-radius: 16px; color: #603329; background: #ffe7dc; font-size: 24px; font-weight: 700; }
+.creator-credit { display: flex; align-items: center; justify-content: flex-end; gap: 0; margin: 0; color: var(--ink); font-size: 22px; font-weight: 700; line-height: 1.2; text-align: right; }
+.creator-credit img { flex: 0 0 50px; width: 50px; height: 50px; object-fit: contain; }
 .site-footer { padding: 3rem max(6vw, calc((100vw - 1320px) / 2)); color: #edf4ef; background: var(--navy); }
 .site-footer p { max-width: 1180px; margin: 0 0 .65rem; color: #d9e3e1; font-size: 24px; line-height: 1.45; }
 .site-footer .footer-title { margin-bottom: .9rem; color: var(--teal-light); }
